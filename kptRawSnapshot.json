@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "portName": "Karachi Port Trust",
+  "berths": [
+    {
+      "berthId": "East-Wharf-01",
+      "containers": [
+        {
+          "containerId": "KPT-401",
+          "importer": "Tariq Textiles",
+          "weightTons": 28,
+          "isCleared": true,
+          "hazardTags": [
+            "flammable"
+          ]
+        },
+        {
+          "containerId": "KPT-402",
+          "importer": "Mehran Chemicals",
+          "weightTons": 35,
+          "isCleared": false,
+          "hazardTags": 
